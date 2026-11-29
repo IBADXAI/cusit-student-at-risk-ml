@@ -1,0 +1,10 @@
+# Data: download it yourself from UCI (check the licence before committing any copy)
+student-por.csv
+student.zip
+empty_test.csv
+# Generated
+eda_charts.png
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
